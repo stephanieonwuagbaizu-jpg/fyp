@@ -1,0 +1,6 @@
+course_code,course_title,lecturer_id,room_id,day,period,day_label,time_slot
+CSC101,Data Structures,LEC001,R-A1,0,1,Monday,10:00 AM - 12:00 PM
+CSC101,Data Structures,LEC001,R-A1,1,0,Tuesday,8:00 AM - 10:00 AM
+CSC101,Data Structures,LEC001,R-A1,0,2,Monday,12:00 PM - 2:00 PM
+MAT201,Linear Algebra,LEC002,R-A1,0,0,Monday,8:00 AM - 10:00 AM
+MAT201,Linear Algebra,LEC002,R-A1,1,1,Tuesday,10:00 AM - 12:00 PM
